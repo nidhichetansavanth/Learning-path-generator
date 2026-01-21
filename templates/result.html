@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Your Learning Path</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <h2>Hello {{ name }} 👋</h2>
+    <h3>Goal: {{ goal }} | Level: {{ skill }}</h3>
+
+    <h3>Recommended Resources:</h3>
+    <ul>
+        {% for title, link in path %}
+            <li><a href="{{ link }}" target="_blank">{{ title }}</a></li>
+        {% endfor %}
+    </ul>
+
+    <br>
+    <a href="/">← Go Back</a>
+</body>
+</html>

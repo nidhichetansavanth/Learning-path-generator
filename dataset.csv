@@ -1,0 +1,11 @@
+title,level,category,description,link
+HTML Basics,Beginner,Web Development,Learn basic HTML for building web pages,https://www.w3schools.com/html/
+CSS Fundamentals,Beginner,Web Development,Style websites using CSS,https://www.w3schools.com/css/
+JavaScript Basics,Beginner,Web Development,Programming fundamentals using JavaScript,https://www.freecodecamp.org/
+React Development,Intermediate,Web Development,Build dynamic UIs using React,https://react.dev/learn
+Machine Learning Intro,Beginner,Data Science,Understand machine learning concepts and models,https://www.coursera.org/learn/machine-learning
+Pandas Library,Intermediate,Data Science,Analyze datasets using pandas library,https://www.kaggle.com/learn
+Deep Learning,Advanced,AI/ML,Learn neural networks and deep architectures,https://www.deeplearning.ai/
+Python Programming,Beginner,Programming,Learn Python programming from scratch,https://www.programiz.com/python-programming
+DSA Practice,Intermediate,DSA,Practice coding problems using data structures and algorithms,https://leetcode.com/
+System Design,Advanced,CS Fundamentals,Learn to design scalable software systems,https://github.com/donnemartin/system-design-primer

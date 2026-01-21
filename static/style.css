@@ -1,0 +1,30 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    text-align: center;
+    padding-top: 50px;
+}
+
+form {
+    background: white;
+    display: inline-block;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+input, select, button {
+    padding: 10px;
+    margin: 10px;
+    width: 250px;
+}
+
+button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1e40af;
+}
